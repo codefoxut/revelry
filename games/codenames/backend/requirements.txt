@@ -2,4 +2,4 @@
 -r ../../configs/pip/pytest_reqs.txt
 websockets>=17.4
 
-httpx>=0.28.1
+httpx>=0.29.0
