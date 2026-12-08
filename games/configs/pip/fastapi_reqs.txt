@@ -1,5 +1,5 @@
 fastapi[all]>=0.165.0
 uvicorn[standard]>=0.55.0
-pydantic-settings>=2.16.3
+pydantic-settings>=2.16.4
 pydantic>=2.14.4
 websockets>=17.4
