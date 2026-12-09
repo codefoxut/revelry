@@ -2,5 +2,5 @@
 
 anthropic==2.14.0
 python-dotenv
-httpx2==2.16.2
+httpx2==2.18.0
 beautifulsoup4
