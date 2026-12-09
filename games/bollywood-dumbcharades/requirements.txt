@@ -1,6 +1,6 @@
 -r ../configs/pip/fastapi_reqs.txt
 
-anthropic==2.14.0
+anthropic==2.17.0
 python-dotenv
 httpx2==2.18.0
 beautifulsoup4
